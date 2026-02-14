@@ -1,0 +1,4 @@
+# GPU Orchestration - dependencies
+torch>=2.0.0
+nvidia-ml-py>=12.535.0
+pyyaml>=6.0
